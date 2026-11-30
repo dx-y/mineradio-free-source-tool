@@ -1,9 +1,16 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Mineradio 优化工具 v4.1
+Mineradio 优化工具 v4.2
 WebView2 渲染引擎 · 界面 100% 复刻 Mineradio 原版玻璃拟态
 （深色渐变 + 点阵纹理 + 毛玻璃卡片 + 青绿发光按钮）
+
+v4.2 适配上游 Mineradio v2.2.0：
+  ① 注入基线重建：server.js / index-loader.js 增强重放到 2.2.0 官方文件，官方新增的
+     cuefield 源循环桥接模块（05-playback/17a、17b）与内置歌单模块（06-lyrics/00-built-in-playlists.js）完整保留
+  ② 官方 2.2.0 的服务端变更全部继承：Spotify 接口下线提示、cuefield 边界/尾部证据透传、更新入口调整
+  ③ 卸载恢复基准同步升级为 2.2.0 官方原样，回滚后不会残留旧版逻辑
+  ④ 11-provider-fallback.js 官方两版一致，增强内容直接沿用
 
 v4.1 增强：
   ① 窗口交互做全：标题栏 JS 拖拽 + 四边四角缩放手柄（fix_point 缩放）
@@ -11,7 +18,7 @@ v4.1 增强：
   ③ 使用说明卡片修复：展开内容超高时内部滚动，不再整体显示不全
   ④ 界面文案低调化：聚焦软件优化介绍，敏感音源相关描述一笔带过
 
-优化内容（相对官方原版 v2.1.0）：
+优化内容（相对官方原版 v2.2.0）：
   ① 官方可播性实测插件  plugin-free-source-official-playable.js
   ② 播放源扩展          free-source-api.js + free-source-servers.json
   ③ 扩展音源接入        lx-runner.js + lx-source-cache.js

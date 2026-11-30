@@ -15,12 +15,12 @@ VSVersionInfo(
         u'080404b0',
         [StringStruct(u'CompanyName', u'Mineradio Community'),
          StringStruct(u'FileDescription', u'Mineradio 优化工具'),
-         StringStruct(u'FileVersion', u'4.1.0.0'),
+         StringStruct(u'FileVersion', u'4.2.0.0'),
          StringStruct(u'InternalName', u'MineradioTool'),
          StringStruct(u'LegalCopyright', u'Copyright (c) 2026 Mineradio Community'),
          StringStruct(u'OriginalFilename', u'MineradioTool_v4.exe'),
          StringStruct(u'ProductName', u'Mineradio 优化工具'),
-         StringStruct(u'ProductVersion', u'4.1.0.0')])
+         StringStruct(u'ProductVersion', u'4.2.0.0')])
     ]),
     VarFileInfo([VarStruct(u'Translation', [2052, 1200])])
   ]
